@@ -22,7 +22,7 @@
 
 > 收录多人维护的 Skill 仓库，适合批量参考。
 
-- _（待补充）_ — 格式示例：`[仓库名](URL) — 一句话说明`
+- [Agent QA](https://github.com/vostride/agent-qa) — 提供三个可直接使用的 Agent Skills，用于编写 Web / Android / iOS 自然语言回归测试、调试失败运行和基于证据做结果分流；当前版本采用 FSL-1.1-ALv2 源码可用许可。
 
 ## 单点 Skill
 
